@@ -1,0 +1,43 @@
+:root {
+    --red: #dc2626;
+    --white: #ffffff;
+    --dark: #1e293b;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body { 
+    font-family: 'Inter', sans-serif; 
+    background-color: var(--white);
+    color: var(--dark);
+    line-height: 1.6;
+}
+
+/* Typography */
+h1, h2 { font-family: 'Playfair Display', serif; }
+
+/* Navbar */
+.navbar { padding: 2rem 5%; display: flex; justify-content: space-between; align-items: center; transition: 0.3s; position: fixed; width: 100%; top: 0; background: white; z-index: 1000; }
+.logo { font-size: 1.5rem; font-weight: bold; letter-spacing: -1px; }
+.logo span { color: var(--red); }
+.nav-links { list-style: none; display: flex; gap: 20px; align-items: center; }
+.nav-cta { background: var(--red); color: white; padding: 10px 20px; text-decoration: none; }
+
+/* Hero */
+.hero { height: 80vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 0 10%; }
+.hero h1 { font-size: 3.5rem; margin-bottom: 20px; }
+
+/* Buttons */
+.btn-primary { background: var(--red); color: white; padding: 15px 30px; text-decoration: none; border: 1px solid var(--red); transition: 0.3s; }
+.btn-primary:hover { background: transparent; color: var(--red); }
+.btn-outline { border: 1px solid var(--dark); padding: 15px 30px; text-decoration: none; color: var(--dark); margin-left: 10px; transition: 0.3s; }
+.btn-outline:hover { background: var(--dark); color: white; }
+
+/* Sections */
+.section { padding: 100px 10%; background: #f9f9f9; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; margin-top: 40px; }
+.card { padding: 30px; background: white; border-top: 3px solid var(--red); }
+
+/* Animation Classes */
+.fade-in { opacity: 0; transform: translateY(30px); transition: all 0.8s ease-out; }
+.fade-in.is-visible { opacity: 1; transform: translateY(0); }
